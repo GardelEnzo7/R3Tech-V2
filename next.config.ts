@@ -9,7 +9,7 @@ const contentSecurityPolicy = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
   "font-src 'self' data:",
-  `connect-src 'self' https://*.clarity.ms https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com${isDevelopment ? ' ws: wss:' : ''}`,
+  `connect-src 'self' https://*.clarity.ms https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://stats.g.doubleclick.net https://www.google.com${isDevelopment ? ' ws: wss:' : ''}`,
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
